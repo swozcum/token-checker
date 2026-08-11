@@ -55,7 +55,7 @@ node index.js
 
 Herhangi bir sorunla karşılaşırsanız veya yardım almak isterseniz, destek sunucumuza katılabilirsiniz:
 
-[![Discord Banner](https://api.weblutions.com/discord/invite/json/)](https://discord.gg/json)
+[![Discord Banner](https://api.weblutions.com/discord/invite/jso/)](https://discord.gg/jso)
 
 ## 🪪 Lisans
 
