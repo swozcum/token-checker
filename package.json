@@ -1,0 +1,11 @@
+{
+  "name": "token-checker",
+  "version": "1.0.0",
+  "description": "detaylı token checker",
+  "main": "index.js",
+  "dependencies": {
+    "debug": "^4.4.3",
+    "discord.js-selfbot-v13": "^3.6.1",
+    "fs": "^0.0.1-security"
+  }
+}
