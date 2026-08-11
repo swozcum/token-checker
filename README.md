@@ -1,4 +1,4 @@
-# 🚀 Detaylı Token Checker
+# 🚀 Token Checker
 
 Bu proje, [@Swozinc](https://www.youtube.com/@Swozinc) tarafından geliştirilen açık kaynaklı ve topluluk destekli bir uygulamadır. Token listelerini hızlı ve detaylı bir şekilde analiz ederek her bir hesap hakkında kapsamlı bilgi üretir.
 
